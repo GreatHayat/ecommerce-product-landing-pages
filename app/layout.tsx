@@ -17,12 +17,12 @@ export const metadata: Metadata = {
     "Smart Portable Blender | 4 Modes, BPA-Free | 149 SAR — Free KSA Delivery",
   description:
     "Shop the smart 4-mode portable blender in Saudi Arabia. 12-blade motor, 420ml insulated vessel, baby food mode & auto-clean. Cash on delivery. Ships to Riyadh, Jeddah & all KSA in 2–3 days.",
-  openGraph: {
-    title:
-      "Smart Portable Blender — 4 Modes, BPA-Free, 149 SAR | Free KSA Delivery",
-    description:
-      "Fresh smoothies, baby food, icy drinks & auto-clean — all in one portable blender. 12-blade motor, 5-hour cold retention. COD available. Deliver anywhere in Saudi Arabia.",
-  },
+  // openGraph: {
+  //   title:
+  //     "Smart Portable Blender — 4 Modes, BPA-Free, 149 SAR | Free KSA Delivery",
+  //   description:
+  //     "Fresh smoothies, baby food, icy drinks & auto-clean — all in one portable blender. 12-blade motor, 5-hour cold retention. COD available. Deliver anywhere in Saudi Arabia.",
+  // },
 };
 
 export default function RootLayout({
